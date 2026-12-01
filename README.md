@@ -1,3 +1,6 @@
+> **This repository is no longer maintained.** It has been archived and receives no updates or security fixes.
+> Retired as part of Shopify's open source cleanup: https://cyber-code-red-oss-burndown.quick.shopify.io/
+
 # Shopify app example: custom field checkout extension
 
 This repo contains an example app that uses [checkout UI extensions](https://shopify.dev/docs/api/checkout-ui-extensions) to build a pre-purchase product offer experience using Remix and React.
